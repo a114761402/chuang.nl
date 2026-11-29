@@ -13,7 +13,7 @@ section[id]{scroll-margin-top:20px}
 h1{font-family:var(--serif);font-size:64px;line-height:1.08;letter-spacing:-2px;margin:0 0 28px;font-weight:700}
 .hl{font-family:var(--hand);font-size:1.15em;color:var(--accent);font-weight:600;position:relative;z-index:0;white-space:nowrap}
 .hl:after{content:"";position:absolute;left:0;right:0;bottom:6px;height:10px;background:#e8a83b55;z-index:-1;transform:rotate(-1deg)}
-.intro{font-size:16px;color:var(--soft);margin:0 0 24px;line-height:1.65;max-width:500px}
+.intro{font-size:16px;color:var(--soft);margin:0;line-height:1.65;max-width:500px}
 .btn{display:inline-flex;padding:11px 22px;font-size:15px;border-radius:4px;font-weight:600;background:var(--accent);color:#fff;transition:opacity .18s}.btn:hover{opacity:.88}
 .note{font-size:13px;color:var(--muted);margin-top:18px}
 .art svg{width:100%;overflow:visible}.beamp{animation:shimmer 4s ease-in-out infinite}@keyframes shimmer{50%{opacity:.55}}
